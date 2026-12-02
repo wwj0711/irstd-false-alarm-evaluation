@@ -1,0 +1,11 @@
+# Core ledger verification (`scripts/verify_internal_43.py` and
+# `scripts/verify_external_14.py`) uses ONLY the Python 3 standard library
+# and requires NO external packages.
+#
+# The packages below are ONLY required to replay the pinned third-party
+# official evaluator checks (`scripts/official_evaluator_check.py`,
+# `scripts/verify_empty_sets.py`, and `scripts/a6_external_eval.py`) on CPU:
+numpy>=1.24
+scipy>=1.10
+scikit-image>=0.20
+torch>=2.0
