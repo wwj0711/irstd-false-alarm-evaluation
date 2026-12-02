@@ -1,0 +1,3 @@
+strategy,threshold,Fa_0995,Fa_nextafter,Fa_nextafter_exact,Pd_nextafter,Pd_nextafter_exact,scope
+DistanceOnly,0.9999999403953552,11.237270860786898,13.971903237951807,296875/21248,97.56613756613757,18440/189,author-reported endpoint; arithmetic checked only; not exhaustive
+OPDC_default,0.9999999403953552,10.662768260542169,12.79991793345256,8703125/679936,97.77777777777777,880/9,author-reported endpoint; arithmetic checked only; not exhaustive

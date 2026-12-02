@@ -1,0 +1,414 @@
+{
+  "scope": "Redacted A6 provenance, empty-set sensitivity, and float32 probability-space saturation audit",
+  "machine_paths_redacted": true,
+  "sctransnet_sirst3_provenance": {
+    "repo_url": "https://github.com/xdFai/SCTransNet.git",
+    "repo_commit": "e0276283794e9a54db334c2105f6e70107312202",
+    "joint_checkpoint_file": "SCTransNet_NUAA_NUDT_IRSTD1K.pth.tar",
+    "joint_checkpoint_sha256": "74bb7120913d459a5a1afbe9c988fbd3a996b4cb306e3808c9436e7d33fffa2f",
+    "author_readme_statement": "The SIRST3 dataset, which combines IRSTD-1K, NUDT-SIRST, and SIRST-v1 (NUAA-SIRST), is used to train SCTransNet (one weight for three datasets).",
+    "train_SIRST3_count": 1676,
+    "train_SIRST3_sha256": "75c32b896b95e29b89edc1f5231f619f275c2b54da0264934e6e0df13d7e7d9a",
+    "test_SIRST3_count": 1079,
+    "test_SIRST3_sha256": "67a0f48b536ea6e2f8c895868c4bcd16c66c7c0a6280fd05ef7cd366d78b8922",
+    "train_test_overlap_count": 0
+  },
+  "special_image_audits": {
+    "XDU785_IRSTD1k": {
+      "native_mask_shape": [
+        512,
+        512
+      ],
+      "native_fg_pixels": 5,
+      "native_mask_sha256": "5831777e0c5db58c44547cb5238e347f71448751869c520e5919c48fa294f490",
+      "resized_256_nearest_fg_pixels": 0,
+      "cause_of_empty_gt": "Official MSHNet _testval_sync_transform resizes 512x512 mask to 256x256 with Image.NEAREST; the 5-px target in XDU785 drops to 0 fg pixels."
+    },
+    "Misc_111_NUAA_SIRST": {
+      "native_image_size_wh": [
+        325,
+        220
+      ],
+      "native_mask_size_wh": [
+        592,
+        400
+      ],
+      "native_mask_fg_pixels": 121,
+      "native_image_sha256": "72561a22b2d1e09a167563f1f3dab7ee04153aabd87579df749ca15ecf3e60b1",
+      "native_mask_sha256": "1bec16e5b0413d08f5b01c70faac97c72454586b03d10129fde778db4194a4aa",
+      "aligned_nearest_fg_pixels": 35,
+      "aligned_shape_hw": [
+        220,
+        325
+      ]
+    }
+  },
+  "sources_redacted": [
+    {
+      "id": "mshnet_irstd1k",
+      "label": "MSHNet (CVPR24) / IRSTD-1k test (256)",
+      "model": "MSHNet",
+      "repo_url": "https://github.com/ying-fu/MSHNet.git",
+      "repo_commit": "46cdfd46802629da51f70124662af7335be74b56",
+      "weight_file": "iou_67.86_IRSTD-1k.pkl",
+      "weight_url": "https://drive.google.com/file/d/1CSDwQG8xg7hv0_oGKa4NCEWUiMRU7eIs/view?usp=sharing",
+      "weight_sha256": "b0380055b4c13a5293d5bb9adab503b40639a8021c82ed1032d64656a5b2efbd",
+      "weight_bytes": 16404355,
+      "dataset": "IRSTD-1k",
+      "eval_resolution": "256x256 (official MSHNet test transform)",
+      "split_file_canonical": "BasicIRSTD/datasets/IRSTD-1K/img_idx/test_IRSTD-1K.txt",
+      "split_sha256": "8c71e474358acb84f2cbebfd1282ffea236f9cb852b7f7c04feb2fd99804c579",
+      "num_images": 201,
+      "sanity_mIoU_05_pct": 67.87,
+      "resized_masks_notes": []
+    },
+    {
+      "id": "mshnet_nudt",
+      "label": "MSHNet (CVPR24) / NUDT-SIRST test (256)",
+      "model": "MSHNet",
+      "repo_url": "https://github.com/ying-fu/MSHNet.git",
+      "repo_commit": "46cdfd46802629da51f70124662af7335be74b56",
+      "weight_file": "NUDT-SIRST_weight.tar",
+      "weight_url": "https://drive.google.com/file/d/1uczanUIHePZqJA79RZu25fv9FNSHSDQZ/view?usp=drive_link",
+      "weight_sha256": "16df487cba46577d8ace25e6a114e9310e86040ee79337a03fafeb83ccf6a0fa",
+      "weight_bytes": 16419285,
+      "dataset": "NUDT-SIRST",
+      "eval_resolution": "256x256 (official MSHNet test transform)",
+      "split_file_canonical": "BasicIRSTD/datasets/NUDT-SIRST/img_idx/test_NUDT-SIRST.txt",
+      "split_sha256": "a463c52ee64b1c803c4a322fe090aaf6bc360844898e3943bb7c64a8e551b86e",
+      "num_images": 664,
+      "sanity_mIoU_05_pct": 80.55,
+      "resized_masks_notes": []
+    },
+    {
+      "id": "sctransnet_irstd1k",
+      "label": "SCTransNet (TGRS24) / IRSTD-1k test (native)",
+      "model": "SCTransNet",
+      "repo_url": "https://github.com/xdFai/SCTransNet.git",
+      "repo_commit": "e0276283794e9a54db334c2105f6e70107312202",
+      "weight_file": "SCTransNet_NUAA_NUDT_IRSTD1K.pth.tar",
+      "weight_url": "https://drive.google.com/file/d/1Kxs2wKG2uq2YiGJOBGWoVz7B1-8DJoz3/view?usp=sharing",
+      "weight_sha256": "74bb7120913d459a5a1afbe9c988fbd3a996b4cb306e3808c9436e7d33fffa2f",
+      "weight_bytes": 45526725,
+      "dataset": "IRSTD-1k",
+      "eval_resolution": "native resolution (pad-to-32, crop back)",
+      "split_file_canonical": "BasicIRSTD/datasets/IRSTD-1K/img_idx/test_IRSTD-1K.txt",
+      "split_sha256": "8c71e474358acb84f2cbebfd1282ffea236f9cb852b7f7c04feb2fd99804c579",
+      "num_images": 201,
+      "sanity_mIoU_05_pct": 68.07,
+      "resized_masks_notes": []
+    },
+    {
+      "id": "sctransnet_nuaa",
+      "label": "SCTransNet (TGRS24) / NUAA-SIRST test (native)",
+      "model": "SCTransNet",
+      "repo_url": "https://github.com/xdFai/SCTransNet.git",
+      "repo_commit": "e0276283794e9a54db334c2105f6e70107312202",
+      "weight_file": "SCTransNet_NUAA_NUDT_IRSTD1K.pth.tar",
+      "weight_url": "https://drive.google.com/file/d/1Kxs2wKG2uq2YiGJOBGWoVz7B1-8DJoz3/view?usp=sharing",
+      "weight_sha256": "74bb7120913d459a5a1afbe9c988fbd3a996b4cb306e3808c9436e7d33fffa2f",
+      "weight_bytes": 45526725,
+      "dataset": "NUAA-SIRST",
+      "eval_resolution": "native resolution (pad-to-32, crop back)",
+      "split_file_canonical": "BasicIRSTD/datasets/NUAA-SIRST/img_idx/test_NUAA-SIRST.txt",
+      "split_sha256": "e49023203a323c247306b314f23c8b3b917093a26984067792355adff7a8386e",
+      "num_images": 214,
+      "sanity_mIoU_05_pct": 77.64,
+      "resized_masks_notes": [
+        "Misc_111:(592, 400)->(325, 220)"
+      ]
+    },
+    {
+      "id": "sctransnet_nudt",
+      "label": "SCTransNet (TGRS24) / NUDT-SIRST test (native)",
+      "model": "SCTransNet",
+      "repo_url": "https://github.com/xdFai/SCTransNet.git",
+      "repo_commit": "e0276283794e9a54db334c2105f6e70107312202",
+      "weight_file": "SCTransNet_NUAA_NUDT_IRSTD1K.pth.tar",
+      "weight_url": "https://drive.google.com/file/d/1Kxs2wKG2uq2YiGJOBGWoVz7B1-8DJoz3/view?usp=sharing",
+      "weight_sha256": "74bb7120913d459a5a1afbe9c988fbd3a996b4cb306e3808c9436e7d33fffa2f",
+      "weight_bytes": 45526725,
+      "dataset": "NUDT-SIRST",
+      "eval_resolution": "native resolution (pad-to-32, crop back)",
+      "split_file_canonical": "BasicIRSTD/datasets/NUDT-SIRST/img_idx/test_NUDT-SIRST.txt",
+      "split_sha256": "a463c52ee64b1c803c4a322fe090aaf6bc360844898e3943bb7c64a8e551b86e",
+      "num_images": 664,
+      "sanity_mIoU_05_pct": 94.11,
+      "resized_masks_notes": []
+    },
+    {
+      "id": "dnanet_nudt",
+      "label": "DNANet-R18 (TIP23) / NUDT-SIRST test (256)",
+      "model": "DNANet-ResNet18",
+      "repo_url": "https://github.com/YeRen123455/Infrared-Small-Target-Detection.git",
+      "repo_commit": "21584be00d19bc3080c78deee0953af250bed99b",
+      "weight_file": "mIoU__DNANet_NUDT-SIRST_epoch.pth.tar",
+      "weight_url": "https://drive.google.com/file/d/1NDvjOiWecfWNPaO12KeIgiJMTKSFS6wj/view?usp=sharing",
+      "weight_sha256": "beb41f3e2c7cc3c159e66a2dd5c9c99bfef615f258e5a9b65ace94182b6637e1",
+      "weight_bytes": 18937813,
+      "dataset": "NUDT-SIRST",
+      "eval_resolution": "256x256 (official DNANet test transform)",
+      "split_file_canonical": "BasicIRSTD/datasets/NUDT-SIRST/img_idx/test_NUDT-SIRST.txt",
+      "split_sha256": "a463c52ee64b1c803c4a322fe090aaf6bc360844898e3943bb7c64a8e551b86e",
+      "num_images": 664,
+      "sanity_mIoU_05_pct": 89.93,
+      "resized_masks_notes": []
+    },
+    {
+      "id": "dnanet_nuaa",
+      "label": "DNANet-R18 (TIP23) / NUAA-SIRST test (256)",
+      "model": "DNANet-ResNet18",
+      "repo_url": "https://github.com/YeRen123455/Infrared-Small-Target-Detection.git",
+      "repo_commit": "21584be00d19bc3080c78deee0953af250bed99b",
+      "weight_file": "mIoU__DNANet_NUAA-SIRST_epoch.pth.tar",
+      "weight_url": "https://drive.google.com/file/d/1W0jFN9ZlaIdGFemYKi34tmJfGxjUGCRc/view?usp=sharing",
+      "weight_sha256": "8af9b5b27a1f36b5c30e5de659349209094002669d008c3eaa24556708641c52",
+      "weight_bytes": 18937814,
+      "dataset": "NUAA-SIRST",
+      "eval_resolution": "256x256 (official DNANet test transform)",
+      "split_file_canonical": "BasicIRSTD/datasets/NUAA-SIRST/img_idx/test_NUAA-SIRST.txt",
+      "split_sha256": "e49023203a323c247306b314f23c8b3b917093a26984067792355adff7a8386e",
+      "num_images": 214,
+      "sanity_mIoU_05_pct": 79.26,
+      "resized_masks_notes": []
+    }
+  ],
+  "empty_set_and_fp_objs_audit": [
+    {
+      "source_id": "mshnet_irstd1k",
+      "dataset": "IRSTD-1k",
+      "num_images": 201,
+      "true_gt_objects_8conn": 294,
+      "ledger_gt_DistanceOnly": 294,
+      "ledger_gt_OPDC_default": 295,
+      "empty_gt_images": [
+        "XDU785"
+      ],
+      "bins_with_tp_or_fp_area_diff_DO_vs_OPDC": 0,
+      "at_z05": {
+        "empty_pred_images": 3,
+        "fp_objs_DistanceOnly": 28,
+        "fp_objs_OPDC_default": 31,
+        "fp_objs_diff_OPDC_minus_DO": 3,
+        "tp_DistanceOnly": 273,
+        "tp_OPDC_default": 273,
+        "Pd_DistanceOnly_pct": 92.85714285714286,
+        "Pd_OPDC_default_pct": 92.54237288135593
+      },
+      "at_z0995": {
+        "empty_pred_images": 4,
+        "fp_objs_DistanceOnly": 21,
+        "fp_objs_OPDC_default": 25,
+        "fp_objs_diff_OPDC_minus_DO": 4
+      },
+      "float32_saturation": {
+        "imgs_with_prob_eq_1": 196,
+        "imgs_with_bg_prob_eq_1": 134
+      }
+    },
+    {
+      "source_id": "mshnet_nudt",
+      "dataset": "NUDT-SIRST",
+      "num_images": 664,
+      "true_gt_objects_8conn": 945,
+      "ledger_gt_DistanceOnly": 945,
+      "ledger_gt_OPDC_default": 945,
+      "empty_gt_images": [],
+      "bins_with_tp_or_fp_area_diff_DO_vs_OPDC": 200,
+      "at_z05": {
+        "empty_pred_images": 0,
+        "fp_objs_DistanceOnly": 64,
+        "fp_objs_OPDC_default": 63,
+        "fp_objs_diff_OPDC_minus_DO": -1,
+        "tp_DistanceOnly": 926,
+        "tp_OPDC_default": 927,
+        "Pd_DistanceOnly_pct": 97.98941798941799,
+        "Pd_OPDC_default_pct": 98.0952380952381
+      },
+      "at_z0995": {
+        "empty_pred_images": 0,
+        "fp_objs_DistanceOnly": 65,
+        "fp_objs_OPDC_default": 64,
+        "fp_objs_diff_OPDC_minus_DO": -1
+      },
+      "float32_saturation": {
+        "imgs_with_prob_eq_1": 664,
+        "imgs_with_bg_prob_eq_1": 409
+      }
+    },
+    {
+      "source_id": "sctransnet_irstd1k",
+      "dataset": "IRSTD-1k",
+      "num_images": 201,
+      "true_gt_objects_8conn": 297,
+      "ledger_gt_DistanceOnly": 297,
+      "ledger_gt_OPDC_default": 297,
+      "empty_gt_images": [],
+      "bins_with_tp_or_fp_area_diff_DO_vs_OPDC": 107,
+      "at_z05": {
+        "empty_pred_images": 3,
+        "fp_objs_DistanceOnly": 50,
+        "fp_objs_OPDC_default": 52,
+        "fp_objs_diff_OPDC_minus_DO": 2,
+        "tp_DistanceOnly": 277,
+        "tp_OPDC_default": 278,
+        "Pd_DistanceOnly_pct": 93.26599326599326,
+        "Pd_OPDC_default_pct": 93.6026936026936
+      },
+      "at_z0995": {
+        "empty_pred_images": 64,
+        "fp_objs_DistanceOnly": 18,
+        "fp_objs_OPDC_default": 83,
+        "fp_objs_diff_OPDC_minus_DO": 65
+      },
+      "float32_saturation": {
+        "imgs_with_prob_eq_1": 3,
+        "imgs_with_bg_prob_eq_1": 0
+      }
+    },
+    {
+      "source_id": "sctransnet_nuaa",
+      "dataset": "NUAA-SIRST",
+      "num_images": 214,
+      "true_gt_objects_8conn": 263,
+      "ledger_gt_DistanceOnly": 263,
+      "ledger_gt_OPDC_default": 263,
+      "empty_gt_images": [],
+      "bins_with_tp_or_fp_area_diff_DO_vs_OPDC": 102,
+      "at_z05": {
+        "empty_pred_images": 1,
+        "fp_objs_DistanceOnly": 17,
+        "fp_objs_OPDC_default": 19,
+        "fp_objs_diff_OPDC_minus_DO": 2,
+        "tp_DistanceOnly": 255,
+        "tp_OPDC_default": 254,
+        "Pd_DistanceOnly_pct": 96.95817490494296,
+        "Pd_OPDC_default_pct": 96.57794676806084
+      },
+      "at_z0995": {
+        "empty_pred_images": 8,
+        "fp_objs_DistanceOnly": 14,
+        "fp_objs_OPDC_default": 22,
+        "fp_objs_diff_OPDC_minus_DO": 8
+      },
+      "float32_saturation": {
+        "imgs_with_prob_eq_1": 50,
+        "imgs_with_bg_prob_eq_1": 0
+      }
+    },
+    {
+      "source_id": "sctransnet_nudt",
+      "dataset": "NUDT-SIRST",
+      "num_images": 664,
+      "true_gt_objects_8conn": 945,
+      "ledger_gt_DistanceOnly": 945,
+      "ledger_gt_OPDC_default": 945,
+      "empty_gt_images": [],
+      "bins_with_tp_or_fp_area_diff_DO_vs_OPDC": 16,
+      "at_z05": {
+        "empty_pred_images": 3,
+        "fp_objs_DistanceOnly": 20,
+        "fp_objs_OPDC_default": 23,
+        "fp_objs_diff_OPDC_minus_DO": 3,
+        "tp_DistanceOnly": 932,
+        "tp_OPDC_default": 932,
+        "Pd_DistanceOnly_pct": 98.62433862433862,
+        "Pd_OPDC_default_pct": 98.62433862433862
+      },
+      "at_z0995": {
+        "empty_pred_images": 6,
+        "fp_objs_DistanceOnly": 50,
+        "fp_objs_OPDC_default": 56,
+        "fp_objs_diff_OPDC_minus_DO": 6
+      },
+      "float32_saturation": {
+        "imgs_with_prob_eq_1": 456,
+        "imgs_with_bg_prob_eq_1": 0
+      }
+    },
+    {
+      "source_id": "dnanet_nudt",
+      "dataset": "NUDT-SIRST",
+      "num_images": 664,
+      "true_gt_objects_8conn": 945,
+      "ledger_gt_DistanceOnly": 945,
+      "ledger_gt_OPDC_default": 945,
+      "empty_gt_images": [],
+      "bins_with_tp_or_fp_area_diff_DO_vs_OPDC": 200,
+      "at_z05": {
+        "empty_pred_images": 2,
+        "fp_objs_DistanceOnly": 18,
+        "fp_objs_OPDC_default": 20,
+        "fp_objs_diff_OPDC_minus_DO": 2,
+        "tp_DistanceOnly": 933,
+        "tp_OPDC_default": 933,
+        "Pd_DistanceOnly_pct": 98.73015873015873,
+        "Pd_OPDC_default_pct": 98.73015873015873
+      },
+      "at_z0995": {
+        "empty_pred_images": 2,
+        "fp_objs_DistanceOnly": 18,
+        "fp_objs_OPDC_default": 20,
+        "fp_objs_diff_OPDC_minus_DO": 2
+      },
+      "float32_saturation": {
+        "imgs_with_prob_eq_1": 662,
+        "imgs_with_bg_prob_eq_1": 235
+      }
+    },
+    {
+      "source_id": "dnanet_nuaa",
+      "dataset": "NUAA-SIRST",
+      "num_images": 214,
+      "true_gt_objects_8conn": 263,
+      "ledger_gt_DistanceOnly": 263,
+      "ledger_gt_OPDC_default": 263,
+      "empty_gt_images": [],
+      "bins_with_tp_or_fp_area_diff_DO_vs_OPDC": 0,
+      "at_z05": {
+        "empty_pred_images": 2,
+        "fp_objs_DistanceOnly": 7,
+        "fp_objs_OPDC_default": 9,
+        "fp_objs_diff_OPDC_minus_DO": 2,
+        "tp_DistanceOnly": 259,
+        "tp_OPDC_default": 259,
+        "Pd_DistanceOnly_pct": 98.47908745247149,
+        "Pd_OPDC_default_pct": 98.47908745247149
+      },
+      "at_z0995": {
+        "empty_pred_images": 2,
+        "fp_objs_DistanceOnly": 5,
+        "fp_objs_OPDC_default": 7,
+        "fp_objs_diff_OPDC_minus_DO": 2
+      },
+      "float32_saturation": {
+        "imgs_with_prob_eq_1": 211,
+        "imgs_with_bg_prob_eq_1": 134
+      }
+    }
+  ],
+  "mshnet_nudt_float32_supremum_check": {
+    "threshold": 0.9999999403953552,
+    "source_id": "mshnet_nudt",
+    "results": {
+      "DistanceOnly": {
+        "fp_area": 608,
+        "total_area": 43515904,
+        "Fa_ppm": 13.971903237951807,
+        "tp_objs": 922,
+        "gt_targets": 945,
+        "Pd_pct": 97.56613756613757,
+        "fp_objs": 79
+      },
+      "OPDC_default": {
+        "fp_area": 557,
+        "total_area": 43515904,
+        "Fa_ppm": 12.79991793345256,
+        "tp_objs": 924,
+        "gt_targets": 945,
+        "Pd_pct": 97.77777777777777,
+        "fp_objs": 77
+      }
+    }
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "gt": 0,
+    "pred": 0,
+    "strategy": "DistanceOnlyMatching",
+    "tp_objs": 0,
+    "fp_objs": 0,
+    "fn_objs": 0,
+    "fp_area": 0
+  },
+  {
+    "gt": 0,
+    "pred": 0,
+    "strategy": "OPDCMatching",
+    "tp_objs": 0,
+    "fp_objs": 1,
+    "fn_objs": 1,
+    "fp_area": 0
+  },
+  {
+    "gt": 0,
+    "pred": 1,
+    "strategy": "DistanceOnlyMatching",
+    "tp_objs": 0,
+    "fp_objs": 1,
+    "fn_objs": 0,
+    "fp_area": 1
+  },
+  {
+    "gt": 0,
+    "pred": 1,
+    "strategy": "OPDCMatching",
+    "tp_objs": 0,
+    "fp_objs": 1,
+    "fn_objs": 1,
+    "fp_area": 1
+  },
+  {
+    "gt": 1,
+    "pred": 0,
+    "strategy": "DistanceOnlyMatching",
+    "tp_objs": 0,
+    "fp_objs": 0,
+    "fn_objs": 1,
+    "fp_area": 0
+  },
+  {
+    "gt": 1,
+    "pred": 0,
+    "strategy": "OPDCMatching",
+    "tp_objs": 0,
+    "fp_objs": 1,
+    "fn_objs": 1,
+    "fp_area": 0
+  },
+  {
+    "gt": 1,
+    "pred": 1,
+    "strategy": "DistanceOnlyMatching",
+    "tp_objs": 1,
+    "fp_objs": 0,
+    "fn_objs": 0,
+    "fp_area": 0
+  },
+  {
+    "gt": 1,
+    "pred": 1,
+    "strategy": "OPDCMatching",
+    "tp_objs": 1,
+    "fp_objs": 0,
+    "fn_objs": 0,
+    "fp_area": 0
+  }
+]

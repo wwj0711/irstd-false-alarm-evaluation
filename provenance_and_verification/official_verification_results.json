@@ -1,0 +1,1526 @@
+{
+  "scope": "synthetic CPU evaluator checks only",
+  "fixture_check": "PASS",
+  "fixture_geometry": {
+    "fragment": [
+      {
+        "z": 0.3,
+        "component_areas": [
+          3
+        ],
+        "background_fp": 0
+      },
+      {
+        "z": 0.5,
+        "component_areas": [
+          1,
+          1
+        ],
+        "background_fp": 0
+      }
+    ],
+    "fragment_asym": [
+      {
+        "z": 0.3,
+        "component_areas": [
+          4
+        ],
+        "background_fp": 0
+      },
+      {
+        "z": 0.5,
+        "component_areas": [
+          1,
+          2
+        ],
+        "background_fp": 0
+      }
+    ],
+    "drift": [
+      {
+        "z": 0.3,
+        "component_areas": [
+          9
+        ],
+        "background_fp": 0
+      },
+      {
+        "z": 0.5,
+        "component_areas": [
+          1
+        ],
+        "background_fp": 0
+      }
+    ],
+    "background_fragment": [
+      {
+        "z": 0.3,
+        "component_areas": [
+          1,
+          5
+        ],
+        "background_fp": 5
+      },
+      {
+        "z": 0.5,
+        "component_areas": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "background_fp": 3
+      }
+    ],
+    "center_shrink": [
+      {
+        "z": 0.3,
+        "component_areas": [
+          9
+        ],
+        "background_fp": 0
+      },
+      {
+        "z": 0.5,
+        "component_areas": [
+          1
+        ],
+        "background_fp": 0
+      }
+    ],
+    "equal_area": [
+      {
+        "z": 0.3,
+        "component_areas": [
+          1,
+          1
+        ],
+        "background_fp": 1
+      },
+      {
+        "z": 0.5,
+        "component_areas": [
+          1,
+          1
+        ],
+        "background_fp": 1
+      }
+    ],
+    "unequal_area": [
+      {
+        "z": 0.3,
+        "component_areas": [
+          1,
+          2
+        ],
+        "background_fp": 2
+      },
+      {
+        "z": 0.5,
+        "component_areas": [
+          1,
+          2
+        ],
+        "background_fp": 2
+      }
+    ]
+  },
+  "static_predictions_not_measurements": {
+    "ordered_partition": {
+      "fragment": [
+        0,
+        1
+      ],
+      "fragment_asym": [
+        0,
+        2
+      ],
+      "drift": [
+        0,
+        1
+      ],
+      "background_fragment": [
+        5,
+        3
+      ],
+      "center_shrink": [
+        0,
+        0
+      ],
+      "equal_area": [
+        1,
+        1
+      ],
+      "unequal_area": [
+        2,
+        2
+      ]
+    },
+    "opdc_partition": {
+      "fragment": [
+        0,
+        1
+      ],
+      "fragment_asym": [
+        0,
+        1
+      ],
+      "drift": [
+        0,
+        1
+      ],
+      "background_fragment": [
+        5,
+        3
+      ],
+      "center_shrink": [
+        0,
+        0
+      ],
+      "equal_area": [
+        1,
+        1
+      ],
+      "unequal_area": [
+        2,
+        2
+      ]
+    },
+    "legacy_source": {
+      "fragment": [
+        0,
+        0
+      ],
+      "fragment_asym": [
+        0,
+        2
+      ],
+      "drift": [
+        0,
+        1
+      ],
+      "background_fragment": [
+        5,
+        0
+      ],
+      "center_shrink": [
+        0,
+        0
+      ],
+      "equal_area": [
+        0,
+        0
+      ],
+      "unequal_area": [
+        2,
+        2
+      ]
+    }
+  },
+  "official_execution_status": "EXECUTED_ALL",
+  "repositories": {
+    "PyIRSTDMetrics": {
+      "repository": "PyIRSTDMetrics",
+      "url": "https://github.com/lartpang/PyIRSTDMetrics.git",
+      "branch_hint": "main",
+      "file": "py_irstd_metrics/targetwise_metrics.py",
+      "commit": "7a828d6ff47e43af37f03954a1b9d5910e3dd24a",
+      "source_sha256": "3ca085a1552c8c1ca920af4212b752f372485818aac30061183b056a623796d1",
+      "origin": "https://github.com/lartpang/PyIRSTDMetrics.git",
+      "dirty": false,
+      "status": "EXECUTED"
+    },
+    "BasicIRSTD": {
+      "repository": "BasicIRSTD",
+      "url": "https://github.com/XinyiYing/BasicIRSTD.git",
+      "branch_hint": "main",
+      "file": "metrics.py",
+      "commit": "95650c3970da070473ae7cbd98d1d610aa69fd5b",
+      "source_sha256": "58d80183141490e0d870e655ca549e635c34ff13c951c087657a212bafbae6cd",
+      "origin": "https://github.com/XinyiYing/BasicIRSTD.git",
+      "dirty": false,
+      "status": "EXECUTED"
+    },
+    "DNANet": {
+      "repository": "DNANet",
+      "url": "https://github.com/YeRen123455/Infrared-Small-Target-Detection.git",
+      "branch_hint": "master",
+      "file": "model/metric.py",
+      "commit": "21584be00d19bc3080c78deee0953af250bed99b",
+      "source_sha256": "b09682903ce0f3a0935348611dcf42bc57ddb35ef0501515ae2fe63dd5f4d7d3",
+      "origin": "https://github.com/YeRen123455/Infrared-Small-Target-Detection.git",
+      "dirty": false,
+      "status": "EXECUTED"
+    },
+    "ISNet": {
+      "repository": "ISNet",
+      "url": "https://github.com/RuiZhang97/ISNet.git",
+      "branch_hint": "master",
+      "file": "model/metric.py",
+      "commit": "c5a7548a9abca04208fdf7bd5a5ee97e33cc056d",
+      "source_sha256": "575fe8cd7433b5a04124451e5146540fa9df4656e8576e71993f6bf6232ae445",
+      "origin": "https://github.com/RuiZhang97/ISNet.git",
+      "dirty": false,
+      "status": "EXECUTED"
+    }
+  },
+  "results": {
+    "PyIRSTDMetrics": {
+      "DistanceOnly": {
+        "fragment": {
+          "points": [
+            {
+              "z": 0.30000000000000004,
+              "U": 0,
+              "Fa": 0.0,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 0,
+              "total_area": 65536
+            },
+            {
+              "z": 0.5,
+              "U": 1,
+              "Fa": 1.52587890625e-05,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 1,
+              "total_area": 65536
+            }
+          ],
+          "expected_partition_U": [
+            0,
+            1
+          ],
+          "expected_source_U": [
+            0,
+            1
+          ],
+          "observed_U": [
+            0,
+            1
+          ],
+          "matches_partition_prediction": true,
+          "matches_source_prediction": true,
+          "delta_U": 1
+        },
+        "fragment_asym": {
+          "points": [
+            {
+              "z": 0.30000000000000004,
+              "U": 0,
+              "Fa": 0.0,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 0,
+              "total_area": 65536
+            },
+            {
+              "z": 0.5,
+              "U": 2,
+              "Fa": 3.0517578125e-05,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 1,
+              "total_area": 65536
+            }
+          ],
+          "expected_partition_U": [
+            0,
+            2
+          ],
+          "expected_source_U": [
+            0,
+            2
+          ],
+          "observed_U": [
+            0,
+            2
+          ],
+          "matches_partition_prediction": true,
+          "matches_source_prediction": true,
+          "delta_U": 2
+        },
+        "drift": {
+          "points": [
+            {
+              "z": 0.30000000000000004,
+              "U": 0,
+              "Fa": 0.0,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 0,
+              "total_area": 65536
+            },
+            {
+              "z": 0.5,
+              "U": 1,
+              "Fa": 1.52587890625e-05,
+              "Pd": 0.0,
+              "matched": 0,
+              "unmatched_components": 1,
+              "total_area": 65536
+            }
+          ],
+          "expected_partition_U": [
+            0,
+            1
+          ],
+          "expected_source_U": [
+            0,
+            1
+          ],
+          "observed_U": [
+            0,
+            1
+          ],
+          "matches_partition_prediction": true,
+          "matches_source_prediction": true,
+          "delta_U": 1
+        },
+        "background_fragment": {
+          "points": [
+            {
+              "z": 0.30000000000000004,
+              "U": 5,
+              "Fa": 7.62939453125e-05,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 1,
+              "total_area": 65536
+            },
+            {
+              "z": 0.5,
+              "U": 3,
+              "Fa": 4.57763671875e-05,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 3,
+              "total_area": 65536
+            }
+          ],
+          "expected_partition_U": [
+            5,
+            3
+          ],
+          "expected_source_U": [
+            5,
+            3
+          ],
+          "observed_U": [
+            5,
+            3
+          ],
+          "matches_partition_prediction": true,
+          "matches_source_prediction": true,
+          "delta_U": -2
+        },
+        "center_shrink": {
+          "points": [
+            {
+              "z": 0.30000000000000004,
+              "U": 0,
+              "Fa": 0.0,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 0,
+              "total_area": 65536
+            },
+            {
+              "z": 0.5,
+              "U": 0,
+              "Fa": 0.0,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 0,
+              "total_area": 65536
+            }
+          ],
+          "expected_partition_U": [
+            0,
+            0
+          ],
+          "expected_source_U": [
+            0,
+            0
+          ],
+          "observed_U": [
+            0,
+            0
+          ],
+          "matches_partition_prediction": true,
+          "matches_source_prediction": true,
+          "delta_U": 0
+        },
+        "equal_area": {
+          "points": [
+            {
+              "z": 0.30000000000000004,
+              "U": 1,
+              "Fa": 1.52587890625e-05,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 1,
+              "total_area": 65536
+            },
+            {
+              "z": 0.5,
+              "U": 1,
+              "Fa": 1.52587890625e-05,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 1,
+              "total_area": 65536
+            }
+          ],
+          "expected_partition_U": [
+            1,
+            1
+          ],
+          "expected_source_U": [
+            1,
+            1
+          ],
+          "observed_U": [
+            1,
+            1
+          ],
+          "matches_partition_prediction": true,
+          "matches_source_prediction": true,
+          "delta_U": 0
+        },
+        "unequal_area": {
+          "points": [
+            {
+              "z": 0.30000000000000004,
+              "U": 2,
+              "Fa": 3.0517578125e-05,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 1,
+              "total_area": 65536
+            },
+            {
+              "z": 0.5,
+              "U": 2,
+              "Fa": 3.0517578125e-05,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 1,
+              "total_area": 65536
+            }
+          ],
+          "expected_partition_U": [
+            2,
+            2
+          ],
+          "expected_source_U": [
+            2,
+            2
+          ],
+          "observed_U": [
+            2,
+            2
+          ],
+          "matches_partition_prediction": true,
+          "matches_source_prediction": true,
+          "delta_U": 0
+        }
+      },
+      "OPDC_default": {
+        "fragment": {
+          "points": [
+            {
+              "z": 0.30000000000000004,
+              "U": 0,
+              "Fa": 0.0,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 0,
+              "total_area": 65536
+            },
+            {
+              "z": 0.5,
+              "U": 1,
+              "Fa": 1.52587890625e-05,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 1,
+              "total_area": 65536
+            }
+          ],
+          "expected_partition_U": [
+            0,
+            1
+          ],
+          "expected_source_U": [
+            0,
+            1
+          ],
+          "observed_U": [
+            0,
+            1
+          ],
+          "matches_partition_prediction": true,
+          "matches_source_prediction": true,
+          "delta_U": 1
+        },
+        "fragment_asym": {
+          "points": [
+            {
+              "z": 0.30000000000000004,
+              "U": 0,
+              "Fa": 0.0,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 0,
+              "total_area": 65536
+            },
+            {
+              "z": 0.5,
+              "U": 1,
+              "Fa": 1.52587890625e-05,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 1,
+              "total_area": 65536
+            }
+          ],
+          "expected_partition_U": [
+            0,
+            1
+          ],
+          "expected_source_U": [
+            0,
+            1
+          ],
+          "observed_U": [
+            0,
+            1
+          ],
+          "matches_partition_prediction": true,
+          "matches_source_prediction": true,
+          "delta_U": 1
+        },
+        "drift": {
+          "points": [
+            {
+              "z": 0.30000000000000004,
+              "U": 0,
+              "Fa": 0.0,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 0,
+              "total_area": 65536
+            },
+            {
+              "z": 0.5,
+              "U": 1,
+              "Fa": 1.52587890625e-05,
+              "Pd": 0.0,
+              "matched": 0,
+              "unmatched_components": 1,
+              "total_area": 65536
+            }
+          ],
+          "expected_partition_U": [
+            0,
+            1
+          ],
+          "expected_source_U": [
+            0,
+            1
+          ],
+          "observed_U": [
+            0,
+            1
+          ],
+          "matches_partition_prediction": true,
+          "matches_source_prediction": true,
+          "delta_U": 1
+        },
+        "background_fragment": {
+          "points": [
+            {
+              "z": 0.30000000000000004,
+              "U": 5,
+              "Fa": 7.62939453125e-05,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 1,
+              "total_area": 65536
+            },
+            {
+              "z": 0.5,
+              "U": 3,
+              "Fa": 4.57763671875e-05,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 3,
+              "total_area": 65536
+            }
+          ],
+          "expected_partition_U": [
+            5,
+            3
+          ],
+          "expected_source_U": [
+            5,
+            3
+          ],
+          "observed_U": [
+            5,
+            3
+          ],
+          "matches_partition_prediction": true,
+          "matches_source_prediction": true,
+          "delta_U": -2
+        },
+        "center_shrink": {
+          "points": [
+            {
+              "z": 0.30000000000000004,
+              "U": 0,
+              "Fa": 0.0,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 0,
+              "total_area": 65536
+            },
+            {
+              "z": 0.5,
+              "U": 0,
+              "Fa": 0.0,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 0,
+              "total_area": 65536
+            }
+          ],
+          "expected_partition_U": [
+            0,
+            0
+          ],
+          "expected_source_U": [
+            0,
+            0
+          ],
+          "observed_U": [
+            0,
+            0
+          ],
+          "matches_partition_prediction": true,
+          "matches_source_prediction": true,
+          "delta_U": 0
+        },
+        "equal_area": {
+          "points": [
+            {
+              "z": 0.30000000000000004,
+              "U": 1,
+              "Fa": 1.52587890625e-05,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 1,
+              "total_area": 65536
+            },
+            {
+              "z": 0.5,
+              "U": 1,
+              "Fa": 1.52587890625e-05,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 1,
+              "total_area": 65536
+            }
+          ],
+          "expected_partition_U": [
+            1,
+            1
+          ],
+          "expected_source_U": [
+            1,
+            1
+          ],
+          "observed_U": [
+            1,
+            1
+          ],
+          "matches_partition_prediction": true,
+          "matches_source_prediction": true,
+          "delta_U": 0
+        },
+        "unequal_area": {
+          "points": [
+            {
+              "z": 0.30000000000000004,
+              "U": 2,
+              "Fa": 3.0517578125e-05,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 1,
+              "total_area": 65536
+            },
+            {
+              "z": 0.5,
+              "U": 2,
+              "Fa": 3.0517578125e-05,
+              "Pd": 1.0,
+              "matched": 1,
+              "unmatched_components": 1,
+              "total_area": 65536
+            }
+          ],
+          "expected_partition_U": [
+            2,
+            2
+          ],
+          "expected_source_U": [
+            2,
+            2
+          ],
+          "observed_U": [
+            2,
+            2
+          ],
+          "matches_partition_prediction": true,
+          "matches_source_prediction": true,
+          "delta_U": 0
+        }
+      }
+    },
+    "BasicIRSTD": {
+      "fragment": {
+        "points": [
+          {
+            "z": 0.3,
+            "U": 0,
+            "Fa": 0.0,
+            "Pd": 1.0,
+            "total_area": 65536
+          },
+          {
+            "z": 0.5,
+            "U": 1,
+            "Fa": 1.52587890625e-05,
+            "Pd": 1.0,
+            "total_area": 65536
+          }
+        ],
+        "expected_partition_U": [
+          0,
+          1
+        ],
+        "expected_source_U": [
+          0,
+          1
+        ],
+        "observed_U": [
+          0,
+          1
+        ],
+        "matches_partition_prediction": true,
+        "matches_source_prediction": true,
+        "delta_U": 1
+      },
+      "fragment_asym": {
+        "points": [
+          {
+            "z": 0.3,
+            "U": 0,
+            "Fa": 0.0,
+            "Pd": 1.0,
+            "total_area": 65536
+          },
+          {
+            "z": 0.5,
+            "U": 2,
+            "Fa": 3.0517578125e-05,
+            "Pd": 1.0,
+            "total_area": 65536
+          }
+        ],
+        "expected_partition_U": [
+          0,
+          2
+        ],
+        "expected_source_U": [
+          0,
+          2
+        ],
+        "observed_U": [
+          0,
+          2
+        ],
+        "matches_partition_prediction": true,
+        "matches_source_prediction": true,
+        "delta_U": 2
+      },
+      "drift": {
+        "points": [
+          {
+            "z": 0.3,
+            "U": 0,
+            "Fa": 0.0,
+            "Pd": 1.0,
+            "total_area": 65536
+          },
+          {
+            "z": 0.5,
+            "U": 1,
+            "Fa": 1.52587890625e-05,
+            "Pd": 0.0,
+            "total_area": 65536
+          }
+        ],
+        "expected_partition_U": [
+          0,
+          1
+        ],
+        "expected_source_U": [
+          0,
+          1
+        ],
+        "observed_U": [
+          0,
+          1
+        ],
+        "matches_partition_prediction": true,
+        "matches_source_prediction": true,
+        "delta_U": 1
+      },
+      "background_fragment": {
+        "points": [
+          {
+            "z": 0.3,
+            "U": 5,
+            "Fa": 7.62939453125e-05,
+            "Pd": 1.0,
+            "total_area": 65536
+          },
+          {
+            "z": 0.5,
+            "U": 3,
+            "Fa": 4.57763671875e-05,
+            "Pd": 1.0,
+            "total_area": 65536
+          }
+        ],
+        "expected_partition_U": [
+          5,
+          3
+        ],
+        "expected_source_U": [
+          5,
+          3
+        ],
+        "observed_U": [
+          5,
+          3
+        ],
+        "matches_partition_prediction": true,
+        "matches_source_prediction": true,
+        "delta_U": -2
+      },
+      "center_shrink": {
+        "points": [
+          {
+            "z": 0.3,
+            "U": 0,
+            "Fa": 0.0,
+            "Pd": 1.0,
+            "total_area": 65536
+          },
+          {
+            "z": 0.5,
+            "U": 0,
+            "Fa": 0.0,
+            "Pd": 1.0,
+            "total_area": 65536
+          }
+        ],
+        "expected_partition_U": [
+          0,
+          0
+        ],
+        "expected_source_U": [
+          0,
+          0
+        ],
+        "observed_U": [
+          0,
+          0
+        ],
+        "matches_partition_prediction": true,
+        "matches_source_prediction": true,
+        "delta_U": 0
+      },
+      "equal_area": {
+        "points": [
+          {
+            "z": 0.3,
+            "U": 1,
+            "Fa": 1.52587890625e-05,
+            "Pd": 1.0,
+            "total_area": 65536
+          },
+          {
+            "z": 0.5,
+            "U": 1,
+            "Fa": 1.52587890625e-05,
+            "Pd": 1.0,
+            "total_area": 65536
+          }
+        ],
+        "expected_partition_U": [
+          1,
+          1
+        ],
+        "expected_source_U": [
+          1,
+          1
+        ],
+        "observed_U": [
+          1,
+          1
+        ],
+        "matches_partition_prediction": true,
+        "matches_source_prediction": true,
+        "delta_U": 0
+      },
+      "unequal_area": {
+        "points": [
+          {
+            "z": 0.3,
+            "U": 2,
+            "Fa": 3.0517578125e-05,
+            "Pd": 1.0,
+            "total_area": 65536
+          },
+          {
+            "z": 0.5,
+            "U": 2,
+            "Fa": 3.0517578125e-05,
+            "Pd": 1.0,
+            "total_area": 65536
+          }
+        ],
+        "expected_partition_U": [
+          2,
+          2
+        ],
+        "expected_source_U": [
+          2,
+          2
+        ],
+        "observed_U": [
+          2,
+          2
+        ],
+        "matches_partition_prediction": true,
+        "matches_source_prediction": true,
+        "delta_U": 0
+      }
+    },
+    "DNANet": {
+      "fragment": {
+        "points": [
+          {
+            "z": 0.3,
+            "U": 0,
+            "Fa": 0.0,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": null
+          },
+          {
+            "z": 0.5,
+            "U": 0,
+            "Fa": 0.0,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": null
+          }
+        ],
+        "expected_partition_U": [
+          0,
+          1
+        ],
+        "expected_source_U": [
+          0,
+          0
+        ],
+        "observed_U": [
+          0,
+          0
+        ],
+        "matches_partition_prediction": false,
+        "matches_source_prediction": true,
+        "delta_U": 0
+      },
+      "fragment_asym": {
+        "points": [
+          {
+            "z": 0.3,
+            "U": 0,
+            "Fa": 0.0,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": null
+          },
+          {
+            "z": 0.5,
+            "U": 2,
+            "Fa": 3.0517578125e-05,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": 65536.0
+          }
+        ],
+        "expected_partition_U": [
+          0,
+          2
+        ],
+        "expected_source_U": [
+          0,
+          2
+        ],
+        "observed_U": [
+          0,
+          2
+        ],
+        "matches_partition_prediction": true,
+        "matches_source_prediction": true,
+        "delta_U": 2
+      },
+      "drift": {
+        "points": [
+          {
+            "z": 0.3,
+            "U": 0,
+            "Fa": 0.0,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": null
+          },
+          {
+            "z": 0.5,
+            "U": 1,
+            "Fa": 1.52587890625e-05,
+            "Pd": 0.0,
+            "true_image_area": 65536,
+            "reported_denominator": 65536.0
+          }
+        ],
+        "expected_partition_U": [
+          0,
+          1
+        ],
+        "expected_source_U": [
+          0,
+          1
+        ],
+        "observed_U": [
+          0,
+          1
+        ],
+        "matches_partition_prediction": true,
+        "matches_source_prediction": true,
+        "delta_U": 1
+      },
+      "background_fragment": {
+        "points": [
+          {
+            "z": 0.3,
+            "U": 5,
+            "Fa": 7.62939453125e-05,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": 65536.0
+          },
+          {
+            "z": 0.5,
+            "U": 0,
+            "Fa": 0.0,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": null
+          }
+        ],
+        "expected_partition_U": [
+          5,
+          3
+        ],
+        "expected_source_U": [
+          5,
+          0
+        ],
+        "observed_U": [
+          5,
+          0
+        ],
+        "matches_partition_prediction": false,
+        "matches_source_prediction": true,
+        "delta_U": -5
+      },
+      "center_shrink": {
+        "points": [
+          {
+            "z": 0.3,
+            "U": 0,
+            "Fa": 0.0,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": null
+          },
+          {
+            "z": 0.5,
+            "U": 0,
+            "Fa": 0.0,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": null
+          }
+        ],
+        "expected_partition_U": [
+          0,
+          0
+        ],
+        "expected_source_U": [
+          0,
+          0
+        ],
+        "observed_U": [
+          0,
+          0
+        ],
+        "matches_partition_prediction": true,
+        "matches_source_prediction": true,
+        "delta_U": 0
+      },
+      "equal_area": {
+        "points": [
+          {
+            "z": 0.3,
+            "U": 0,
+            "Fa": 0.0,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": null
+          },
+          {
+            "z": 0.5,
+            "U": 0,
+            "Fa": 0.0,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": null
+          }
+        ],
+        "expected_partition_U": [
+          1,
+          1
+        ],
+        "expected_source_U": [
+          0,
+          0
+        ],
+        "observed_U": [
+          0,
+          0
+        ],
+        "matches_partition_prediction": false,
+        "matches_source_prediction": true,
+        "delta_U": 0
+      },
+      "unequal_area": {
+        "points": [
+          {
+            "z": 0.3,
+            "U": 2,
+            "Fa": 3.0517578125e-05,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": 65536.0
+          },
+          {
+            "z": 0.5,
+            "U": 2,
+            "Fa": 3.0517578125e-05,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": 65536.0
+          }
+        ],
+        "expected_partition_U": [
+          2,
+          2
+        ],
+        "expected_source_U": [
+          2,
+          2
+        ],
+        "observed_U": [
+          2,
+          2
+        ],
+        "matches_partition_prediction": true,
+        "matches_source_prediction": true,
+        "delta_U": 0
+      }
+    },
+    "ISNet": {
+      "fragment": {
+        "points": [
+          {
+            "z": 0.3,
+            "U": 0,
+            "Fa": 0.0,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": null
+          },
+          {
+            "z": 0.5,
+            "U": 0,
+            "Fa": 0.0,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": null
+          }
+        ],
+        "expected_partition_U": [
+          0,
+          1
+        ],
+        "expected_source_U": [
+          0,
+          0
+        ],
+        "observed_U": [
+          0,
+          0
+        ],
+        "matches_partition_prediction": false,
+        "matches_source_prediction": true,
+        "delta_U": 0
+      },
+      "fragment_asym": {
+        "points": [
+          {
+            "z": 0.3,
+            "U": 0,
+            "Fa": 0.0,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": null
+          },
+          {
+            "z": 0.5,
+            "U": 2,
+            "Fa": 7.62939453125e-06,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": 262144.0
+          }
+        ],
+        "expected_partition_U": [
+          0,
+          2
+        ],
+        "expected_source_U": [
+          0,
+          2
+        ],
+        "observed_U": [
+          0,
+          2
+        ],
+        "matches_partition_prediction": true,
+        "matches_source_prediction": true,
+        "delta_U": 2
+      },
+      "drift": {
+        "points": [
+          {
+            "z": 0.3,
+            "U": 0,
+            "Fa": 0.0,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": null
+          },
+          {
+            "z": 0.5,
+            "U": 1,
+            "Fa": 3.814697265625e-06,
+            "Pd": 0.0,
+            "true_image_area": 65536,
+            "reported_denominator": 262144.0
+          }
+        ],
+        "expected_partition_U": [
+          0,
+          1
+        ],
+        "expected_source_U": [
+          0,
+          1
+        ],
+        "observed_U": [
+          0,
+          1
+        ],
+        "matches_partition_prediction": true,
+        "matches_source_prediction": true,
+        "delta_U": 1
+      },
+      "background_fragment": {
+        "points": [
+          {
+            "z": 0.3,
+            "U": 5,
+            "Fa": 1.9073486328125e-05,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": 262144.0
+          },
+          {
+            "z": 0.5,
+            "U": 0,
+            "Fa": 0.0,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": null
+          }
+        ],
+        "expected_partition_U": [
+          5,
+          3
+        ],
+        "expected_source_U": [
+          5,
+          0
+        ],
+        "observed_U": [
+          5,
+          0
+        ],
+        "matches_partition_prediction": false,
+        "matches_source_prediction": true,
+        "delta_U": -5
+      },
+      "center_shrink": {
+        "points": [
+          {
+            "z": 0.3,
+            "U": 0,
+            "Fa": 0.0,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": null
+          },
+          {
+            "z": 0.5,
+            "U": 0,
+            "Fa": 0.0,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": null
+          }
+        ],
+        "expected_partition_U": [
+          0,
+          0
+        ],
+        "expected_source_U": [
+          0,
+          0
+        ],
+        "observed_U": [
+          0,
+          0
+        ],
+        "matches_partition_prediction": true,
+        "matches_source_prediction": true,
+        "delta_U": 0
+      },
+      "equal_area": {
+        "points": [
+          {
+            "z": 0.3,
+            "U": 0,
+            "Fa": 0.0,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": null
+          },
+          {
+            "z": 0.5,
+            "U": 0,
+            "Fa": 0.0,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": null
+          }
+        ],
+        "expected_partition_U": [
+          1,
+          1
+        ],
+        "expected_source_U": [
+          0,
+          0
+        ],
+        "observed_U": [
+          0,
+          0
+        ],
+        "matches_partition_prediction": false,
+        "matches_source_prediction": true,
+        "delta_U": 0
+      },
+      "unequal_area": {
+        "points": [
+          {
+            "z": 0.3,
+            "U": 2,
+            "Fa": 7.62939453125e-06,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": 262144.0
+          },
+          {
+            "z": 0.5,
+            "U": 2,
+            "Fa": 7.62939453125e-06,
+            "Pd": 1.0,
+            "true_image_area": 65536,
+            "reported_denominator": 262144.0
+          }
+        ],
+        "expected_partition_U": [
+          2,
+          2
+        ],
+        "expected_source_U": [
+          2,
+          2
+        ],
+        "observed_U": [
+          2,
+          2
+        ],
+        "matches_partition_prediction": true,
+        "matches_source_prediction": true,
+        "delta_U": 0
+      }
+    }
+  },
+  "source_prediction_checks": {
+    "observed_cases": 35,
+    "expected_cases": 35,
+    "matching_cases": 35,
+    "status": "PASS"
+  }
+}

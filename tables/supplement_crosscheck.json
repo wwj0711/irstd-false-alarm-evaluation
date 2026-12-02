@@ -1,0 +1,404 @@
+{
+  "status": "PASS_MANIFEST_AND_LEDGER_CROSSCHECK",
+  "manifest_rows": 2822,
+  "unique_source_image_pairs": 2822,
+  "unique_reported_weight_hashes": 5,
+  "source_metadata_matches": 7,
+  "source_summaries": [
+    {
+      "id": "mshnet_irstd1k",
+      "images": 201,
+      "total_pixels": 13172736,
+      "true_gt_objects_manifest": 294,
+      "gt_objects_opdc": 295,
+      "empty_gt_ids": [
+        "XDU785"
+      ],
+      "saturated_images": 196,
+      "background_saturated_images": 134,
+      "different_tp_or_fp_area_bins": 0,
+      "fp_count_decomposition": [
+        {
+          "threshold": "0.5",
+          "reported_empty_pred_images": 3,
+          "fp_do": 28,
+          "fp_opdc": 31,
+          "fp_gap": 3,
+          "actual_match_count_contribution": 0
+        },
+        {
+          "threshold": "0.995",
+          "reported_empty_pred_images": 4,
+          "fp_do": 21,
+          "fp_opdc": 25,
+          "fp_gap": 4,
+          "actual_match_count_contribution": 0
+        }
+      ]
+    },
+    {
+      "id": "mshnet_nudt",
+      "images": 664,
+      "total_pixels": 43515904,
+      "true_gt_objects_manifest": 945,
+      "gt_objects_opdc": 945,
+      "empty_gt_ids": [],
+      "saturated_images": 664,
+      "background_saturated_images": 409,
+      "different_tp_or_fp_area_bins": 200,
+      "fp_count_decomposition": [
+        {
+          "threshold": "0.5",
+          "reported_empty_pred_images": 0,
+          "fp_do": 64,
+          "fp_opdc": 63,
+          "fp_gap": -1,
+          "actual_match_count_contribution": -1
+        },
+        {
+          "threshold": "0.995",
+          "reported_empty_pred_images": 0,
+          "fp_do": 65,
+          "fp_opdc": 64,
+          "fp_gap": -1,
+          "actual_match_count_contribution": -1
+        }
+      ]
+    },
+    {
+      "id": "sctransnet_irstd1k",
+      "images": 201,
+      "total_pixels": 52690944,
+      "true_gt_objects_manifest": 297,
+      "gt_objects_opdc": 297,
+      "empty_gt_ids": [],
+      "saturated_images": 3,
+      "background_saturated_images": 0,
+      "different_tp_or_fp_area_bins": 107,
+      "fp_count_decomposition": [
+        {
+          "threshold": "0.5",
+          "reported_empty_pred_images": 3,
+          "fp_do": 50,
+          "fp_opdc": 52,
+          "fp_gap": 2,
+          "actual_match_count_contribution": -1
+        },
+        {
+          "threshold": "0.995",
+          "reported_empty_pred_images": 64,
+          "fp_do": 18,
+          "fp_opdc": 83,
+          "fp_gap": 65,
+          "actual_match_count_contribution": 1
+        }
+      ]
+    },
+    {
+      "id": "sctransnet_nuaa",
+      "images": 214,
+      "total_pixels": 14577078,
+      "true_gt_objects_manifest": 263,
+      "gt_objects_opdc": 263,
+      "empty_gt_ids": [],
+      "saturated_images": 50,
+      "background_saturated_images": 0,
+      "different_tp_or_fp_area_bins": 102,
+      "fp_count_decomposition": [
+        {
+          "threshold": "0.5",
+          "reported_empty_pred_images": 1,
+          "fp_do": 17,
+          "fp_opdc": 19,
+          "fp_gap": 2,
+          "actual_match_count_contribution": 1
+        },
+        {
+          "threshold": "0.995",
+          "reported_empty_pred_images": 8,
+          "fp_do": 14,
+          "fp_opdc": 22,
+          "fp_gap": 8,
+          "actual_match_count_contribution": 0
+        }
+      ]
+    },
+    {
+      "id": "sctransnet_nudt",
+      "images": 664,
+      "total_pixels": 43515904,
+      "true_gt_objects_manifest": 945,
+      "gt_objects_opdc": 945,
+      "empty_gt_ids": [],
+      "saturated_images": 456,
+      "background_saturated_images": 0,
+      "different_tp_or_fp_area_bins": 16,
+      "fp_count_decomposition": [
+        {
+          "threshold": "0.5",
+          "reported_empty_pred_images": 3,
+          "fp_do": 20,
+          "fp_opdc": 23,
+          "fp_gap": 3,
+          "actual_match_count_contribution": 0
+        },
+        {
+          "threshold": "0.995",
+          "reported_empty_pred_images": 6,
+          "fp_do": 50,
+          "fp_opdc": 56,
+          "fp_gap": 6,
+          "actual_match_count_contribution": 0
+        }
+      ]
+    },
+    {
+      "id": "dnanet_nudt",
+      "images": 664,
+      "total_pixels": 43515904,
+      "true_gt_objects_manifest": 945,
+      "gt_objects_opdc": 945,
+      "empty_gt_ids": [],
+      "saturated_images": 662,
+      "background_saturated_images": 235,
+      "different_tp_or_fp_area_bins": 200,
+      "fp_count_decomposition": [
+        {
+          "threshold": "0.5",
+          "reported_empty_pred_images": 2,
+          "fp_do": 18,
+          "fp_opdc": 20,
+          "fp_gap": 2,
+          "actual_match_count_contribution": 0
+        },
+        {
+          "threshold": "0.995",
+          "reported_empty_pred_images": 2,
+          "fp_do": 18,
+          "fp_opdc": 20,
+          "fp_gap": 2,
+          "actual_match_count_contribution": 0
+        }
+      ]
+    },
+    {
+      "id": "dnanet_nuaa",
+      "images": 214,
+      "total_pixels": 14024704,
+      "true_gt_objects_manifest": 263,
+      "gt_objects_opdc": 263,
+      "empty_gt_ids": [],
+      "saturated_images": 211,
+      "background_saturated_images": 134,
+      "different_tp_or_fp_area_bins": 0,
+      "fp_count_decomposition": [
+        {
+          "threshold": "0.5",
+          "reported_empty_pred_images": 2,
+          "fp_do": 7,
+          "fp_opdc": 9,
+          "fp_gap": 2,
+          "actual_match_count_contribution": 0
+        },
+        {
+          "threshold": "0.995",
+          "reported_empty_pred_images": 2,
+          "fp_do": 5,
+          "fp_opdc": 7,
+          "fp_gap": 2,
+          "actual_match_count_contribution": 0
+        }
+      ]
+    }
+  ],
+  "denominator_sensitivity": [
+    {
+      "H": 2,
+      "metric": "E_H",
+      "official_opdc_fraction": "0",
+      "real_gt_denominator_sensitivity_fraction": "0",
+      "official_distance_fraction": "0",
+      "delta_pp": 0.0
+    },
+    {
+      "H": 2,
+      "metric": "Raw_H",
+      "official_opdc_fraction": "74919936/3134375",
+      "real_gt_denominator_sensitivity_fraction": "1783808/74375",
+      "official_distance_fraction": "1783808/74375",
+      "delta_pp": 0.08130160376014813
+    },
+    {
+      "H": 2,
+      "metric": "Step_area",
+      "official_opdc_fraction": "0",
+      "real_gt_denominator_sensitivity_fraction": "0",
+      "official_distance_fraction": "0",
+      "delta_pp": 0.0
+    },
+    {
+      "H": 2,
+      "metric": "Lin_area",
+      "official_opdc_fraction": "37459968/3134375",
+      "real_gt_denominator_sensitivity_fraction": "891904/74375",
+      "official_distance_fraction": "891904/74375",
+      "delta_pp": 0.04065080188007406
+    },
+    {
+      "H": 2,
+      "metric": "Raw_area",
+      "official_opdc_fraction": "37459968/3134375",
+      "real_gt_denominator_sensitivity_fraction": "891904/74375",
+      "official_distance_fraction": "891904/74375",
+      "delta_pp": 0.04065080188007406
+    },
+    {
+      "H": 5,
+      "metric": "E_H",
+      "official_opdc_fraction": "0",
+      "real_gt_denominator_sensitivity_fraction": "0",
+      "official_distance_fraction": "0",
+      "delta_pp": 0.0
+    },
+    {
+      "H": 5,
+      "metric": "Raw_H",
+      "official_opdc_fraction": "37459968/626875",
+      "real_gt_denominator_sensitivity_fraction": "891904/14875",
+      "official_distance_fraction": "891904/14875",
+      "delta_pp": 0.2032540094003703
+    },
+    {
+      "H": 5,
+      "metric": "Step_area",
+      "official_opdc_fraction": "0",
+      "real_gt_denominator_sensitivity_fraction": "0",
+      "official_distance_fraction": "0",
+      "delta_pp": 0.0
+    },
+    {
+      "H": 5,
+      "metric": "Lin_area",
+      "official_opdc_fraction": "18729984/626875",
+      "real_gt_denominator_sensitivity_fraction": "445952/14875",
+      "official_distance_fraction": "445952/14875",
+      "delta_pp": 0.10162700470018515
+    },
+    {
+      "H": 5,
+      "metric": "Raw_area",
+      "official_opdc_fraction": "18729984/626875",
+      "real_gt_denominator_sensitivity_fraction": "445952/14875",
+      "official_distance_fraction": "445952/14875",
+      "delta_pp": 0.10162700470018515
+    },
+    {
+      "H": 10,
+      "metric": "E_H",
+      "official_opdc_fraction": "5460/59",
+      "real_gt_denominator_sensitivity_fraction": "650/7",
+      "official_distance_fraction": "650/7",
+      "delta_pp": 0.31476997578692495
+    },
+    {
+      "H": 10,
+      "metric": "Raw_H",
+      "official_opdc_fraction": "5460/59",
+      "real_gt_denominator_sensitivity_fraction": "650/7",
+      "official_distance_fraction": "650/7",
+      "delta_pp": 0.31476997578692495
+    },
+    {
+      "H": 10,
+      "metric": "Step_area",
+      "official_opdc_fraction": "21134295/1011968",
+      "real_gt_denominator_sensitivity_fraction": "5031975/240128",
+      "official_distance_fraction": "5031975/240128",
+      "delta_pp": 0.07103520777619168
+    },
+    {
+      "H": 10,
+      "metric": "Lin_area",
+      "official_opdc_fraction": "114784215/2023936",
+      "real_gt_denominator_sensitivity_fraction": "3904225/68608",
+      "official_distance_fraction": "3904225/68608",
+      "delta_pp": 0.1929025917815583
+    },
+    {
+      "H": 10,
+      "metric": "Raw_area",
+      "official_opdc_fraction": "114784215/2023936",
+      "real_gt_denominator_sensitivity_fraction": "3904225/68608",
+      "official_distance_fraction": "3904225/68608",
+      "delta_pp": 0.1929025917815583
+    },
+    {
+      "H": 20,
+      "metric": "E_H",
+      "official_opdc_fraction": "5520/59",
+      "real_gt_denominator_sensitivity_fraction": "4600/49",
+      "official_distance_fraction": "4600/49",
+      "delta_pp": 0.3182289865098582
+    },
+    {
+      "H": 20,
+      "metric": "Raw_H",
+      "official_opdc_fraction": "44952351642584/480471994375",
+      "real_gt_denominator_sensitivity_fraction": "22476175821292/239421637875",
+      "official_distance_fraction": "22476175821292/239421637875",
+      "delta_pp": 0.318226987289397
+    },
+    {
+      "H": 20,
+      "metric": "Step_area",
+      "official_opdc_fraction": "347371115/6071808",
+      "real_gt_denominator_sensitivity_fraction": "248122225/4322304",
+      "official_distance_fraction": "248122225/4322304",
+      "delta_pp": 0.19459350571722703
+    },
+    {
+      "H": 20,
+      "metric": "Lin_area",
+      "official_opdc_fraction": "1824625085/24287232",
+      "real_gt_denominator_sensitivity_fraction": "9123125425/121024512",
+      "official_distance_fraction": "9123125425/121024512",
+      "delta_pp": 0.25553376243570464
+    },
+    {
+      "H": 20,
+      "metric": "Raw_area",
+      "official_opdc_fraction": "7427902507396882733/98892667770240000",
+      "real_gt_denominator_sensitivity_fraction": "7427902507396882733/98557438387968000",
+      "official_distance_fraction": "7427902507396882733/98557438387968000",
+      "delta_pp": 0.25547874361781986
+    }
+  ],
+  "endpoint_arithmetic": [
+    {
+      "strategy": "DistanceOnly",
+      "threshold": 0.9999999403953552,
+      "Fa_0995": 11.237270860786898,
+      "Fa_nextafter": 13.971903237951807,
+      "Fa_nextafter_exact": "296875/21248",
+      "Pd_nextafter": 97.56613756613757,
+      "Pd_nextafter_exact": "18440/189",
+      "scope": "author-reported endpoint; arithmetic checked only; not exhaustive"
+    },
+    {
+      "strategy": "OPDC_default",
+      "threshold": 0.9999999403953552,
+      "Fa_0995": 10.662768260542169,
+      "Fa_nextafter": 12.79991793345256,
+      "Fa_nextafter_exact": "8703125/679936",
+      "Pd_nextafter": 97.77777777777777,
+      "Pd_nextafter_exact": "880/9",
+      "scope": "author-reported endpoint; arithmetic checked only; not exhaustive"
+    }
+  ],
+  "limitations": [
+    "No original NPY arrays, checkpoint bytes or native image/mask files supplied. Hash syntax and consistency of summaries are checked; not the underlying assets.",
+    "Empty-prediction counts and new endpoints originate in the supplement; no replay from maps.",
+    "No exhaustive score-breakpoint sweep; the endpoint cannot rule out feasible intermediate thresholds under nonmonotonic Fa.",
+    "Reported SCTransNet joint split overlap has not been independently checked from original split files in this supplement."
+  ]
+}

@@ -1,0 +1,5 @@
+repository,url,branch_hint,file,commit,source_sha256,status,error
+PyIRSTDMetrics,https://github.com/lartpang/PyIRSTDMetrics.git,main,py_irstd_metrics/targetwise_metrics.py,7a828d6ff47e43af37f03954a1b9d5910e3dd24a,3ca085a1552c8c1ca920af4212b752f372485818aac30061183b056a623796d1,EXECUTED,
+BasicIRSTD,https://github.com/XinyiYing/BasicIRSTD.git,main,metrics.py,95650c3970da070473ae7cbd98d1d610aa69fd5b,58d80183141490e0d870e655ca549e635c34ff13c951c087657a212bafbae6cd,EXECUTED,
+DNANet,https://github.com/YeRen123455/Infrared-Small-Target-Detection.git,master,model/metric.py,21584be00d19bc3080c78deee0953af250bed99b,b09682903ce0f3a0935348611dcf42bc57ddb35ef0501515ae2fe63dd5f4d7d3,EXECUTED,
+ISNet,https://github.com/RuiZhang97/ISNet.git,master,model/metric.py,c5a7548a9abca04208fdf7bd5a5ee97e33cc056d,575fe8cd7433b5a04124451e5146540fa9df4656e8576e71993f6bf6232ae445,EXECUTED,
